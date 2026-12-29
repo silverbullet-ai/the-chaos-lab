@@ -62,4 +62,4 @@ The experiments contained in this repository may have questionable practical app
 
 Their educational value, however, is entirely intentional.
 
-**Enter at your own risk.**S
+**Enter at your own risk.**
