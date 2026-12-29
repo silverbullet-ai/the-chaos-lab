@@ -1,9 +1,9 @@
 # 🧪 The Chaos Lab
 
-![GitHub repo size](https://img.shields.io/github/repo-size/silverbullet-ai/the-chaos-lab?style=flat-square)
-![GitHub last commit](https://img.shields.io/github/last-commit/silverbullet-ai/the-chaos-lab?style=flat-square)
-![GitHub stars](https://img.shields.io/github/stars/silverbullet-ai/the-chaos-lab?style=flat-square)
-![GitHub license](https://img.shields.io/github/license/silverbullet-ai/the-chaos-lab?style=flat-square)
+![Type](https://img.shields.io/badge/Type-Experimental_Playground-blueviolet?style=flat-square)
+![Approach](https://img.shields.io/badge/Approach-Curiosity_Driven-blue?style=flat-square)
+![Engineering](https://img.shields.io/badge/Engineering-Questionable-orange?style=flat-square)
+![Sanity](https://img.shields.io/badge/Sanity-Under_Investigation-red?style=flat-square)
 
 > *Where curiosity meets questionable engineering decisions.*
 
