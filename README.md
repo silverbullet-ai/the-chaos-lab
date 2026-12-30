@@ -34,15 +34,29 @@ To explore unconventional ideas, experiment with unfamiliar technologies, build 
 ```text
 the-chaos-lab/
 │
+├── chaos-env/                  # Shared Conda environment
+│
 ├── experiments/
 │   │
-│   └── DUM-E/
+│   └── 001-DUM-E/              # Experiment 001
+│       ├── modules/
+│       ├── data/
+│       ├── models/
+│       ├── tests/
+│       ├── learnings.ipynb
+│       └── README.md
 │
+├── laboratory-notes.ipynb      # Repository-wide learning notes
+├── lab-supplies.txt            # Shared project dependencies
 ├── README.md
 └── .gitignore
 ```
 
-Each experiment lives in its own directory with its own implementation, dependencies, documentation, and learning notes.
+Each experiment lives in its own numbered directory with its implementation, documentation, and experiment-specific learning notes.
+
+The repository maintains a shared Conda environment and a central dependency file, `lab-supplies.txt`, for all experiments.
+
+Repository-wide concepts, tooling, and engineering discoveries are documented in `laboratory-notes.ipynb`, while individual experiments maintain their own `learnings.ipynb` notebooks.
 
 ## 🧪 What Counts as an Experiment?
 
