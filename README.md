@@ -27,7 +27,7 @@ To explore unconventional ideas, experiment with unfamiliar technologies, build 
 
 | # | Experiment | Description | Status |
 | :--- | :--- | :--- | :--- |
-| 001 | [DUM-E](https://the-dum-e.streamlit.app/) | An artificially unintelligent AI attempting to become smarter. | 🟢 Completed — [Live App](https://the-dum-e.streamlit.app/) · v1.0.0 |
+| 001 | [DUM-E](https://github.com/silverbullet-ai/the-chaos-lab/tree/main/experiments/001-dum-e)  | An artificially unintelligent AI attempting to become smarter. | 🟢 Completed — [Live App](https://the-dum-e.streamlit.app/) · v1.0.0 |
 
 ## 🛠️ Repository Structure
 
