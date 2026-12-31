@@ -27,7 +27,7 @@ To explore unconventional ideas, experiment with unfamiliar technologies, build 
 
 | # | Experiment | Description | Status |
 | :--- | :--- | :--- | :--- |
-| 001 | DUM-E | An artificially unintelligent AI attempting to become smarter. | Planned |
+| 001 | [DUM-E](https://the-dum-e.streamlit.app/) | An artificially unintelligent AI attempting to become smarter. | 🟢 Completed — [Live App](https://the-dum-e.streamlit.app/) · v1.0.0 |
 
 ## 🛠️ Repository Structure
 

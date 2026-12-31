@@ -10,6 +10,14 @@
 ![Version](https://img.shields.io/badge/Version-1.0.0-success)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
+🚀 Live Demo
+
+🤖 Meet DUM-E — Try the Live Application
+
+Go ahead. Say hello. Confuse it. Question its intelligence.
+
+It probably won't help, but it'll be entertaining. 😂
+
 DUM-E is a miniature experimental AI chatbot built to explore the fascinating world of machine learning, NLP and conversational systems.
 
 Powered by traditional machine learning, a questionable personality, unpredictable chaos levels and an unnecessarily large ego, DUM-E attempts to understand human messages and respond accordingly.
