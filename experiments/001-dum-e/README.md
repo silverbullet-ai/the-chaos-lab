@@ -5,18 +5,20 @@
 > Artificial intelligence. Artificial confidence. Genuine embarrassment.
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python&logoColor=white)
-![Scikit-learn](<https://img.shields.io/badge/Scikit--learn-Machine%20Learning-orange?logo=scikitlearn&logoColor=white>)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-orange?logo=scikitlearn&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Interface-FF4B4B?logo=streamlit&logoColor=white)
 ![Version](https://img.shields.io/badge/Version-1.0.0-success)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
-🚀 Live Demo
+## 🚀 Live Demo
 
-🤖 Meet DUM-E — Try the Live Application
+**[🤖 Meet DUM-E — Try the Live Application](https://the-dum-e.streamlit.app/)**
 
 Go ahead. Say hello. Confuse it. Question its intelligence.
 
 It probably won't help, but it'll be entertaining. 😂
+
+---
 
 DUM-E is a miniature experimental AI chatbot built to explore the fascinating world of machine learning, NLP and conversational systems.
 
