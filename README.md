@@ -43,7 +43,7 @@ the-chaos-lab/
 │       ├── data/
 │       ├── models/
 │       ├── tests/
-│       ├── learnings.ipynb
+│       ├── stuff-and-things.ipynb
 │       └── README.md
 │
 ├── laboratory-notes.ipynb      # Repository-wide learning notes
@@ -56,7 +56,7 @@ Each experiment lives in its own numbered directory with its implementation, doc
 
 The repository maintains a shared Conda environment and a central dependency file, `lab-supplies.txt`, for all experiments.
 
-Repository-wide concepts, tooling, and engineering discoveries are documented in `laboratory-notes.ipynb`, while individual experiments maintain their own `learnings.ipynb` notebooks.
+Repository-wide concepts, tooling, and engineering discoveries are documented in `laboratory-notes.ipynb`, while individual experiments maintain their own `stuff-and-things.ipynb` notebooks.
 
 ## 🧪 What Counts as an Experiment?
 
